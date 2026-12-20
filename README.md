@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there, I'm Paul-Klein-947 🐛
 
-<!--
-**Paul-Klein-947/Paul-Klein-947** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+DevOps engineer · Learning something new every day
 
-Here are some ideas to get you started:
+> Hey! Making the web a bit faster. Mostly Rust & Linux. Speaks Mandarin, Romanian & a bit of English.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Right now
+
+- 📍 Around Boulder, CO, USA
+- 🧪 Exploring distributed systems
+- 🔨 Building my dotfiles
+
+### Away from the keyboard
+
+- Into synths and philosophy
+- Always up for a good book recommendation
